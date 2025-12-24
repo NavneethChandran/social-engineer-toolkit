@@ -1,0 +1,3 @@
+Applicant_ID,Name,Family_Income,Exam_Score,Original_Status,Final_Status
+103,Vikram,5000000,70,Approved,REJECTED (Income Fraud)
+105,Rahul,1500000,35,Approved,REJECTED (Income Fraud)

@@ -1,0 +1,4 @@
+Applicant_ID,Name,Family_Income,Exam_Score,Original_Status,Final_Status
+101,Raju,50000,85,Approved,APPROVED
+102,Sita,45000,92,Approved,APPROVED
+104,Meena,30000,88,Approved,APPROVED
